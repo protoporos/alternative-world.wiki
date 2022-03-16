@@ -1,6 +1,6 @@
 1. Grow the idea  
+   - [x] write manifesto  
    - [ ] connect with people  
-   - [ ] write manifesto  
    - [ ] design blueprint  
 1. Deploy idea and start creating
    - [ ] collect money
