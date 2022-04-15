@@ -38,4 +38,4 @@ Every label related with DNA is about ideas/concepts/information that have somet
 * big-picture : Exploring how such new economy works within society and earth
 * _documentation : For issues related to documentation
 * _duplicate : this topic has already been raised somewhere else
-* _help wanted : I can't to this alone
+* _help wanted : I can't do this alone
