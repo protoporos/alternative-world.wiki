@@ -9,7 +9,7 @@ ist eine Reduzierung von Produktion und Konsum, die das menschliche Wohlbefinden
 Zusammenschluss oder Verband von Personen (natürlichen oder juristischen) zu Zwecken der Erwerbstätigkeit oder der wirtschaftlichen oder sozialen Förderung der Mitglieder durch gemeinschaftlichen wirtschaftlichen Geschäftsbetrieb.
 
 # P
-### [Prefigurative Politik](https://en.wikipedia.org/wiki/Prefigurative_politics):
+### [Präfigurative Politik](https://en.wikipedia.org/wiki/Prefigurative_politics):
 According to Carl Boggs, who coined the term, the desire is to embody "within the ongoing political practice of a movement [...] those forms of social relations, decision-making, culture, and human experience that are the ultimate goal"
 
 # R  
